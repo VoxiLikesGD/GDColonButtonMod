@@ -3,12 +3,19 @@
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		"mac": "2.2091"
 	},
 	"id": "voxilikesgd.gd-colon-button",
 	"name": "GD Colon Button",
 	"version": "v1.0.0",
 	"developer": "VoxiLikesGD",
-	"description": "Adds a GD Colon button to the CreatorLayer"
+	"description": "Adds a GD Colon button to the CreatorLayer that opens his YouTube channel.",
+	"tags": [
+		"joke",
+		"interface"
+	],
+	"links": {
+		"source": "https://github.com"
+	}
 }
+
